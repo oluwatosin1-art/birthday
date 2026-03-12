@@ -3,8 +3,6 @@ import { motion } from 'framer-motion';
 import { 
   FaHeart, 
   FaStar, 
-  FaCamera, 
-  FaMusic, 
   FaCoffee,
   FaMoon,
   FaSun,

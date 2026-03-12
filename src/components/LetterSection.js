@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FaHeart, FaEnvelope, FaEnvelopeOpen, FaFeather } from 'react-icons/fa';
+import { FaHeart,  FaFeather } from 'react-icons/fa';
 
 const LetterSection = ({ bestie, theme }) => {
   const [isOpen, setIsOpen] = useState(false);

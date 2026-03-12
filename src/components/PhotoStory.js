@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { FaHeart, FaCamera, FaSun, FaCloud } from 'react-icons/fa';
+import { FaHeart, FaSun, FaCloud } from 'react-icons/fa';
 
 const PhotoStory = ({ theme }) => {
   const { scrollYProgress } = useScroll();

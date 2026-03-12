@@ -1,17 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion} from 'framer-motion';
 import ReactConfetti from 'react-confetti';
 import { 
   FaHeart, 
-  FaMusic, 
-  FaCamera, 
-  FaStar,
   FaVolumeUp,
   FaVolumeMute,
-  FaCloud,
-  FaMoon,
-  FaSun,
-  FaSparkles
 } from 'react-icons/fa';
 
 // Import components
@@ -31,8 +24,8 @@ function App() {
     height: window.innerHeight,
   });
 
-  const { scrollYProgress } = useScroll();
-  const backgroundY = useTransform(scrollYProgress, [0, 1], ['0%', '50%']);
+  // const { scrollYProgress } = useScroll();
+ // const backgroundY = useTransform(scrollYProgress, [0, 1], ['0%', '50%']);
   
   // Bestie's details - UPDATE THESE!
   const bestie = {

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 // FIXED: Using correct icon names from react-icons/fa
-import { FaHeart, FaStar, FaFeather } from 'react-icons/fa';
+import { FaHeart, FaStar } from 'react-icons/fa';
 
 const HeroSection = ({ bestie, theme }) => {
   const [sparkles, setSparkles] = useState([]);

@@ -5,7 +5,6 @@ import {
   FaPause, 
   FaVolumeUp,
   FaHeart,
-  FaMusic
 } from 'react-icons/fa';
 
 const MusicPlayer = ({ isPlaying, setIsPlaying, theme }) => {
